@@ -18,12 +18,8 @@ O projeto foi desenvolvido durante meus estudos de lógica de programação e te
 
 ## 🛠️ Tecnologias utilizadas
 
-- HTML5
-- CSS3
 - JavaScript
 - ResponsiveVoice
-
-Os arquivos HTML5 e CSS3 foram disponibilizados pela ALURA
 
 ## 💻 Sobre o desenvolvimento
 
@@ -52,3 +48,7 @@ Durante o desenvolvimento, foram utilizados conceitos como:
 Este projeto contribuiu para o desenvolvimento da minha lógica de programação e para a compreensão de como o JavaScript pode transformar páginas estáticas em aplicações interativas.
 
 Também foi uma oportunidade de praticar a manipulação do DOM, a criação de funções reutilizáveis e a integração de funcionalidades externas.
+
+---
+
+Desenvolvido como parte dos estudos em programação e desenvolvimento web.
