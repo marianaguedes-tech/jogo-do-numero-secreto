@@ -1,36 +1,54 @@
 
-# Jogo do Número Secreto 🎯
+# 🎯 Jogo do Número Secreto
 
-## Sobre o projeto
+Um jogo interativo desenvolvido com HTML, CSS e JavaScript, no qual o objetivo é descobrir o número secreto gerado aleatoriamente pelo sistema, utilizando o menor número de tentativas possível.
 
-Jogo desenvolvido durante meus estudos de lógica
-de programação com JavaScript.
+O projeto foi desenvolvido durante meus estudos de lógica de programação e tem como objetivo aplicar conceitos fundamentais de JavaScript na construção de uma aplicação web interativa.
 
-O objetivo é descobrir o número secreto gerado
-aleatoriamente pelo sistema.
+## 🚀 Funcionalidades
 
-## Funcionalidades
+- Sorteio aleatório de números entre 1 e 10.
+- Verificação dos palpites do jogador.
+- Indicação se o número secreto é maior ou menor que o palpite.
+- Contagem de tentativas até acertar o número.
+- Prevenção de números sorteados repetidamente.
+- Reinicialização da partida.
+- Limpeza automática do campo de entrada.
+- Leitura das mensagens por voz utilizando ResponsiveVoice.
 
-- Geração de número aleatório
-- Validação das tentativas
-- Dicas para encontrar o número secreto
-- Contagem de tentativas
-- Reinício do jogo
+## 🛠️ Tecnologias utilizadas
 
-## Tecnologias utilizadas
-
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
+- ResponsiveVoice
 
-Os arquivos HTML e CSS foram disponibilizados pela ALURA
+Os arquivos HTML5 e CSS3 foram disponibilizados pela ALURA
 
-## Aprendizados
+## 💻 Sobre o desenvolvimento
 
-Neste projeto, pratiquei funções, variáveis,
-condicionais, arrays e manipulação do DOM.
+O HTML e o CSS foram utilizados como estrutura e base visual do projeto. O JavaScript foi responsável por implementar a lógica do jogo, ativar as funcionalidades dos elementos HTML e realizar a manipulação dinâmica da interface.
 
-## Como executar
+Durante o desenvolvimento, foram utilizados conceitos como:
 
-1. Clone este repositório.
-2. Abra o arquivo index.html no navegador.
+- Variáveis e funções.
+- Estruturas condicionais.
+- Arrays e métodos.
+- Geração de números aleatórios.
+- Manipulação do DOM.
+- Recursividade.
+- Controle de eventos e interação com elementos HTML.
+
+## 🎮 Como jogar
+
+1. Digite um número entre 1 e 10.
+2. Clique no botão para realizar seu palpite.
+3. Receba uma dica indicando se o número secreto é maior ou menor.
+4. Continue tentando até descobrir o número correto.
+5. Ao vencer, reinicie o jogo para jogar novamente.
+
+## 📚 Aprendizados
+
+Este projeto contribuiu para o desenvolvimento da minha lógica de programação e para a compreensão de como o JavaScript pode transformar páginas estáticas em aplicações interativas.
+
+Também foi uma oportunidade de praticar a manipulação do DOM, a criação de funções reutilizáveis e a integração de funcionalidades externas.
