@@ -18,6 +18,8 @@ O projeto foi desenvolvido durante meus estudos de lógica de programação e te
 
 ## 🛠️ Tecnologias utilizadas
 
+- HTML5 (estrutura fornecida)
+- CSS3 (estilização fornecida
 - JavaScript
 - ResponsiveVoice
 
